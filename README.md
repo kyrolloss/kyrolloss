@@ -42,7 +42,6 @@ I'm a passionate **Flutter Developer** who turns ideas into clean, scalable, and
 
 <br>
 
-## Learning & Goals
 
 
 <br>
