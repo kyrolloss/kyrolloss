@@ -44,32 +44,6 @@ I'm a passionate **Flutter Developer** who turns ideas into clean, scalable, and
 
 ## Learning & Goals
 
-<table>
-<tr>
-<th width="50%">Currently Learning</th>
-<th width="50%">2027 Goals</th>
-</tr>
-<tr>
-<td valign="top">
-
-- Oracle Database Administration
-- Backend Development
-- Cloud Technologies
-- AI and Computer Vision
-- Advanced Software Architecture
-
-</td>
-<td valign="top">
-
-- Build production-ready applications
-- Become a stronger full-stack developer
-- Integrate AI into real-world applications
-- Improve software architecture skills
-- Contribute to open-source projects
-
-</td>
-</tr>
-</table>
 
 <br>
 
